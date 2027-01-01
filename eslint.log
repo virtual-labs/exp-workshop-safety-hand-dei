@@ -1,0 +1,308 @@
+
+/home/runner/work/exp-workshop-safety-hand-dei/exp-workshop-safety-hand-dei/experiment/simulation/assets/bench-C5_0woTJ.js
+  1:56456  warning  'c' is defined but never used  no-unused-vars
+
+/home/runner/work/exp-workshop-safety-hand-dei/exp-workshop-safety-hand-dei/experiment/simulation/assets/index-B_GAhjdw.js
+   11:25      warning  'tn' is a function                                                         no-func-assign
+   11:1098    warning  Empty block statement                                                      no-empty
+   11:3301    warning  'n' is defined but never used                                              no-unused-vars
+   11:5171    warning  't' is defined but never used                                              no-unused-vars
+   20:25      warning  'sn' is a function                                                         no-func-assign
+   20:6099    warning  's' is defined but never used                                              no-unused-vars
+   20:6155    warning  's' is defined but never used                                              no-unused-vars
+   20:6211    warning  's' is defined but never used                                              no-unused-vars
+   20:6267    warning  's' is defined but never used                                              no-unused-vars
+   20:6745    warning  'e' is defined but never used                                              no-unused-vars
+   20:6747    warning  't' is defined but never used                                              no-unused-vars
+   20:6782    warning  'e' is defined but never used                                              no-unused-vars
+   20:6935    warning  'o' is assigned a value but never used                                     no-unused-vars
+   20:7180    warning  's' is defined but never used                                              no-unused-vars
+   29:25      warning  'Xn' is a function                                                         no-func-assign
+   29:758     warning  Empty block statement                                                      no-empty
+   29:1847    warning  Empty block statement                                                      no-empty
+   29:3485    warning  's' is defined but never used                                              no-unused-vars
+   37:4878    warning  'require' is not defined                                                   no-undef
+   37:4926    warning  Empty block statement                                                      no-empty
+   37:8990    warning  's' is defined but never used                                              no-unused-vars
+   37:8992    warning  'e' is defined but never used                                              no-unused-vars
+   37:10798   warning  'g' is assigned a value but never used                                     no-unused-vars
+   37:20268   warning  'e' is defined but never used                                              no-unused-vars
+   37:20270   warning  't' is defined but never used                                              no-unused-vars
+   37:25647   warning  'r' is assigned a value but never used                                     no-unused-vars
+   37:28016   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:32950   warning  Unexpected comma in middle of array                                        no-sparse-arrays
+   37:49519   warning  'd' is assigned a value but never used                                     no-unused-vars
+   37:49530   warning  'f' is assigned a value but never used                                     no-unused-vars
+   37:49544   warning  'm' is assigned a value but never used                                     no-unused-vars
+   37:49554   warning  'x' is assigned a value but never used                                     no-unused-vars
+   37:51410   warning  'h' is assigned a value but never used                                     no-unused-vars
+   37:51423   warning  'd' is assigned a value but never used                                     no-unused-vars
+   37:51433   warning  'f' is assigned a value but never used                                     no-unused-vars
+   37:52402   warning  's' is defined but never used                                              no-unused-vars
+   37:52410   warning  'e' is defined but never used                                              no-unused-vars
+   37:52426   warning  't' is defined but never used                                              no-unused-vars
+   37:52444   warning  'n' is defined but never used                                              no-unused-vars
+   37:52463   warning  'r' is defined but never used                                              no-unused-vars
+   37:52472   warning  'i' is defined but never used                                              no-unused-vars
+   37:52485   warning  'o' is defined but never used                                              no-unused-vars
+   37:52499   warning  'a' is defined but never used                                              no-unused-vars
+   37:52506   warning  'c' is defined but never used                                              no-unused-vars
+   37:52516   warning  'u' is defined but never used                                              no-unused-vars
+   37:53383   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:55888   warning  'm' is assigned a value but never used                                     no-unused-vars
+   37:56667   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:105925  warning  'e' is defined but never used                                              no-unused-vars
+   37:105927  warning  't' is defined but never used                                              no-unused-vars
+   37:105929  warning  'n' is defined but never used                                              no-unused-vars
+   37:107176  warning  'd' is assigned a value but never used                                     no-unused-vars
+   37:113604  warning  'e' is defined but never used                                              no-unused-vars
+   37:113962  warning  'n' is defined but never used                                              no-unused-vars
+   37:114000  warning  'n' is defined but never used                                              no-unused-vars
+   37:114270  warning  Empty block statement                                                      no-empty
+  134:793     warning  Unnecessary escape character: \[                                           no-useless-escape
+  134:2244    warning  'r' is defined but never used                                              no-unused-vars
+  134:24743   warning  'r' is defined but never used                                              no-unused-vars
+  134:24745   warning  'i' is defined but never used                                              no-unused-vars
+  134:24747   warning  'o' is defined but never used                                              no-unused-vars
+  134:24800   warning  'r' is defined but never used                                              no-unused-vars
+  134:24802   warning  'i' is defined but never used                                              no-unused-vars
+  134:24804   warning  'o' is defined but never used                                              no-unused-vars
+  134:24859   warning  'r' is defined but never used                                              no-unused-vars
+  134:24861   warning  'i' is defined but never used                                              no-unused-vars
+  134:24863   warning  'o' is defined but never used                                              no-unused-vars
+  134:24865   warning  'a' is defined but never used                                              no-unused-vars
+  134:32363   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  134:42189   warning  'r' is defined but never used                                              no-unused-vars
+  134:42191   warning  'i' is defined but never used                                              no-unused-vars
+  134:42431   warning  'r' is defined but never used                                              no-unused-vars
+  134:42433   warning  'i' is defined but never used                                              no-unused-vars
+  134:42435   warning  'o' is defined but never used                                              no-unused-vars
+  134:43805   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  134:43847   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  141:189     warning  Unnecessary escape character: \(                                           no-useless-escape
+  141:3509    warning  Empty block statement                                                      no-empty
+  141:6218    warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  141:10988   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  141:11116   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  141:26042   warning  'p' is defined but never used                                              no-unused-vars
+
+/home/runner/work/exp-workshop-safety-hand-dei/exp-workshop-safety-hand-dei/experiment/simulation/assets/r3f-Ro2CS-z0.js
+    9:1588   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+    9:4656   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   17:376    warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   25:948    warning  'setImmediate' is not defined                                              no-undef
+   33:596    warning  Unexpected combined character in character class                           no-misleading-character-class
+   33:3023   warning  Unnecessary escape character: \-                                           no-useless-escape
+   33:4912   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:202    warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   37:1216   warning  Empty block statement                                                      no-empty
+   37:2389   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:3869   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:3910   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:4077   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:4104   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:4695   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:6032   warning  'MSApp' is not defined                                                     no-undef
+   37:6080   warning  'MSApp' is not defined                                                     no-undef
+   37:7460   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:7553   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:8636   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   37:9657   warning  Expected to return a value in method 'get'                                 getter-return
+   37:9790   warning  'i' is defined but never used                                              no-unused-vars
+   37:9792   warning  'o' is defined but never used                                              no-unused-vars
+   37:9794   warning  'a' is defined but never used                                              no-unused-vars
+   37:9796   warning  'c' is defined but never used                                              no-unused-vars
+   37:9798   warning  'd' is defined but never used                                              no-unused-vars
+   37:9800   warning  'p' is defined but never used                                              no-unused-vars
+   37:9973   warning  'e' is defined but never used                                              no-unused-vars
+   37:9975   warning  't' is defined but never used                                              no-unused-vars
+   37:9977   warning  'n' is defined but never used                                              no-unused-vars
+   37:9979   warning  'i' is defined but never used                                              no-unused-vars
+   37:9981   warning  'o' is defined but never used                                              no-unused-vars
+   37:9983   warning  'a' is defined but never used                                              no-unused-vars
+   37:9985   warning  'c' is defined but never used                                              no-unused-vars
+   37:9987   warning  'd' is defined but never used                                              no-unused-vars
+   37:9989   warning  'p' is defined but never used                                              no-unused-vars
+   37:10041  warning  'e' is defined but never used                                              no-unused-vars
+   37:10043  warning  't' is defined but never used                                              no-unused-vars
+   37:10045  warning  'n' is defined but never used                                              no-unused-vars
+   37:10047  warning  'i' is defined but never used                                              no-unused-vars
+   37:10049  warning  'o' is defined but never used                                              no-unused-vars
+   37:10051  warning  'a' is defined but never used                                              no-unused-vars
+   37:10053  warning  'c' is defined but never used                                              no-unused-vars
+   37:10055  warning  'd' is defined but never used                                              no-unused-vars
+   37:10057  warning  'p' is defined but never used                                              no-unused-vars
+   37:11890  warning  Empty block statement                                                      no-empty
+   37:19777  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:20120  warning  Invalid typeof comparison value                                            valid-typeof
+   37:20294  warning  Invalid typeof comparison value                                            valid-typeof
+   37:22166  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   37:27711  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   37:29177  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   37:33278  warning  Expected a 'break' statement before 'case'                                 no-fallthrough
+   37:33465  warning  Expected a 'break' statement before 'case'                                 no-fallthrough
+   37:34582  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   37:36027  warning  Expected a 'break' statement before 'case'                                 no-fallthrough
+   37:37457  warning  Unexpected control character(s) in regular expression: \x00                no-control-regex
+   38:1506   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   38:1606   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   38:14669  warning  Expected a 'break' statement before 'case'                                 no-fallthrough
+   38:15126  warning  Unexpected constant condition                                              no-constant-condition
+   38:15720  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   38:22292  warning  Empty block statement                                                      no-empty
+   38:22301  warning  Empty block statement                                                      no-empty
+   38:25677  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   38:26540  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   40:3968   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   40:5090   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   40:12874  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:12895  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:12965  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:13147  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:13249  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:13329  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:13353  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:13405  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:13760  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:15957  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:16236  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:16683  warning  Unnecessary escape character: \/                                           no-useless-escape
+   40:17565  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:17874  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:25906  warning  Empty block statement                                                      no-empty
+   40:25941  warning  Expected a 'break' statement before 'case'                                 no-fallthrough
+   40:30024  warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   40:31004  warning  't' is defined but never used                                              no-unused-vars
+   40:31006  warning  'n' is defined but never used                                              no-unused-vars
+   40:31034  warning  't' is defined but never used                                              no-unused-vars
+   40:31036  warning  'n' is defined but never used                                              no-unused-vars
+   40:34761  warning  Unexpected constant condition                                              no-constant-condition
+   40:39289  warning  Unexpected constant condition                                              no-constant-condition
+   40:39581  warning  Unexpected constant condition                                              no-constant-condition
+   40:42617  warning  Empty block statement                                                      no-empty
+   40:53038  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   40:54444  warning  'i0' is a function                                                         no-func-assign
+   40:54450  warning  'o0' is a function                                                         no-func-assign
+   40:55368  warning  '__REACT_DEVTOOLS_GLOBAL_HOOK__' is not defined                            no-undef
+   40:55467  warning  Empty block statement                                                      no-empty
+   40:57500  warning  '__REACT_DEVTOOLS_GLOBAL_HOOK__' is not defined                            no-undef
+   40:57557  warning  '__REACT_DEVTOOLS_GLOBAL_HOOK__' is not defined                            no-undef
+   56:1666   warning  'Ol' is a function                                                         no-func-assign
+   72:948    warning  'setImmediate' is not defined                                              no-undef
+   80:1645   warning  Empty block statement                                                      no-empty
+   84:202    warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   84:4360   warning  Empty block statement                                                      no-empty
+   84:8400   warning  Expected a 'break' statement before 'case'                                 no-fallthrough
+   84:8888   warning  Unexpected constant condition                                              no-constant-condition
+   84:9503   warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   84:10347  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   84:26177  warning  Empty block statement                                                      no-empty
+   84:26186  warning  Empty block statement                                                      no-empty
+   86:10802  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   86:11946  warning  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   86:21078  warning  Empty block statement                                                      no-empty
+   86:27043  warning  'l' is defined but never used                                              no-unused-vars
+   86:27045  warning  'u' is defined but never used                                              no-unused-vars
+   86:27073  warning  'l' is defined but never used                                              no-unused-vars
+   86:27075  warning  'u' is defined but never used                                              no-unused-vars
+   86:32692  warning  Unexpected constant condition                                              no-constant-condition
+   86:37145  warning  Unexpected constant condition                                              no-constant-condition
+   86:37425  warning  Unexpected constant condition                                              no-constant-condition
+   86:40439  warning  Empty block statement                                                      no-empty
+   90:930    warning  '__REACT_DEVTOOLS_GLOBAL_HOOK__' is not defined                            no-undef
+   90:1034   warning  Empty block statement                                                      no-empty
+   90:3929   warning  Empty block statement                                                      no-empty
+   90:5351   warning  'S' is assigned a value but never used                                     no-unused-vars
+   90:5381   warning  'N' is assigned a value but never used                                     no-unused-vars
+   90:5631   warning  'g' is defined but never used                                              no-unused-vars
+   90:5633   warning  'E' is defined but never used                                              no-unused-vars
+   90:5635   warning  'k' is defined but never used                                              no-unused-vars
+   90:6804   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   90:9717   warning  't' is defined but never used                                              no-unused-vars
+   90:9723   warning  'n' is defined but never used                                              no-unused-vars
+   90:9729   warning  'i' is defined but never used                                              no-unused-vars
+   90:9747   warning  'a' is assigned a value but never used                                     no-unused-vars
+   90:9753   warning  'c' is assigned a value but never used                                     no-unused-vars
+   90:9759   warning  'd' is assigned a value but never used                                     no-unused-vars
+   90:9875   warning  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+   90:27151  warning  't' is defined but never used                                              no-unused-vars
+   90:27588  warning  Empty block statement                                                      no-empty
+   90:29250  warning  'o' is defined but never used                                              no-unused-vars
+   90:33623  warning  'n' is already defined                                                     no-redeclare
+  127:686    warning  'i' is already defined                                                     no-redeclare
+  127:1400   warning  'ct' is already defined                                                    no-redeclare
+  127:1434   warning  'ct' is already defined                                                    no-redeclare
+  127:1470   warning  'ct' is already defined                                                    no-redeclare
+  127:1506   warning  'ct' is already defined                                                    no-redeclare
+  127:1560   warning  'ct' is already defined                                                    no-redeclare
+  127:2561   warning  'z' is already defined                                                     no-redeclare
+  127:2892   warning  'A' is already defined                                                     no-redeclare
+  127:3133   warning  'pe' is already defined                                                    no-redeclare
+  127:3329   warning  'z' is already defined                                                     no-redeclare
+  127:3453   warning  'me' is already defined                                                    no-redeclare
+  127:3476   warning  'ie' is already defined                                                    no-redeclare
+  127:4062   warning  'cx' is assigned a value but never used                                    no-unused-vars
+  127:4072   warning  Empty block statement                                                      no-empty
+  274:18     warning  'W' is defined but never used                                              no-unused-vars
+  274:487    warning  Unnecessary escape character: \-                                           no-useless-escape
+  277:1749   warning  Unexpected lexical declaration in case block                               no-case-declarations
+  277:1850   warning  Unexpected lexical declaration in case block                               no-case-declarations
+  277:2866   warning  '_' is already defined                                                     no-redeclare
+  277:2906   warning  '_' is already defined                                                     no-redeclare
+  277:2957   warning  '_' is already defined                                                     no-redeclare
+  277:3383   warning  'le' is already defined                                                    no-redeclare
+  277:3857   warning  'ue' is already defined                                                    no-redeclare
+  277:3883   warning  'te' is already defined                                                    no-redeclare
+  277:4166   warning  'ae' is already defined                                                    no-redeclare
+  277:5189   warning  'it' is already defined                                                    no-redeclare
+  277:5289   warning  'Ve' is already defined                                                    no-redeclare
+  277:5295   warning  'nt' is already defined                                                    no-redeclare
+  277:5329   warning  'Fe' is already defined                                                    no-redeclare
+  277:6029   warning  'Re' is already defined                                                    no-redeclare
+  277:6974   warning  'te' is already defined                                                    no-redeclare
+  277:7011   warning  'J' is already defined                                                     no-redeclare
+  277:8435   warning  'Fe' is already defined                                                    no-redeclare
+  277:8655   warning  'Vt' is already defined                                                    no-redeclare
+  277:12490  warning  'J' is already defined                                                     no-redeclare
+  277:12606  warning  'J' is already defined                                                     no-redeclare
+  277:12844  warning  'we' is already defined                                                    no-redeclare
+  277:14573  warning  'Le' is already defined                                                    no-redeclare
+  277:14583  warning  'Re' is already defined                                                    no-redeclare
+  277:14976  warning  'Fe' is already defined                                                    no-redeclare
+  277:15214  warning  'Ve' is already defined                                                    no-redeclare
+  277:15268  warning  'nt' is already defined                                                    no-redeclare
+  277:15361  warning  'Re' is already defined                                                    no-redeclare
+  277:15532  warning  'Re' is already defined                                                    no-redeclare
+  277:15560  warning  'Le' is already defined                                                    no-redeclare
+  277:15633  warning  'zt' is already defined                                                    no-redeclare
+  277:23390  warning  Redundant double negation                                                  no-extra-boolean-cast
+  277:31986  warning  Empty block statement                                                      no-empty
+
+/home/runner/work/exp-workshop-safety-hand-dei/exp-workshop-safety-hand-dei/experiment/simulation/assets/three-CSmSaF3a.js
+     5:82581   warning  Expected a conditional expression and instead saw an assignment  no-cond-assign
+     5:82595   warning  Unnecessary escape character: \)                                 no-useless-escape
+     5:82673   warning  Expected a conditional expression and instead saw an assignment  no-cond-assign
+     5:82887   warning  Expected a conditional expression and instead saw an assignment  no-cond-assign
+     5:82899   warning  Unnecessary escape character: \%                                 no-useless-escape
+     5:82913   warning  Unnecessary escape character: \%                                 no-useless-escape
+     5:82927   warning  Unnecessary escape character: \%                                 no-useless-escape
+     5:83134   warning  Expected a conditional expression and instead saw an assignment  no-cond-assign
+     5:83170   warning  Unnecessary escape character: \%                                 no-useless-escape
+     5:83190   warning  Unnecessary escape character: \%                                 no-useless-escape
+     5:83397   warning  Expected a conditional expression and instead saw an assignment  no-cond-assign
+     5:83401   warning  Unnecessary escape character: \#                                 no-useless-escape
+  3815:17831   warning  Empty block statement                                            no-empty
+  3815:18212   warning  'VideoFrame' is not defined                                      no-undef
+  3815:43676   warning  'VideoFrame' is not defined                                      no-undef
+  3839:3358    warning  'XRWebGLLayer' is not defined                                    no-undef
+  3839:3809    warning  'XRWebGLBinding' is not defined                                  no-undef
+  3839:49319   warning  '__THREE_DEVTOOLS__' is not defined                              no-undef
+  3839:50508   warning  '__THREE_DEVTOOLS__' is not defined                              no-undef
+  3839:186381  warning  Unnecessary escape character: \/                                 no-useless-escape
+  3839:197472  warning  Unexpected lexical declaration in case block                     no-case-declarations
+  3839:215314  warning  Unnecessary escape character: \/                                 no-useless-escape
+  3839:260178  warning  '__THREE_DEVTOOLS__' is not defined                              no-undef
+
+✖ 296 problems (0 errors, 296 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
